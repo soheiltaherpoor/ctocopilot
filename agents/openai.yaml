@@ -1,0 +1,4 @@
+interface:
+  display_name: CTO Copilot
+  short_description: Prepare technical decisions and leadership reports
+  default_prompt: Use $ctocopilot to prepare evidence-based technical decisions, team capacity plans and executive technology reports. Respond in my language.
